@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TermTrack - CodeWithMahdi</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/mobile.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="shortcut icon" href="images/logoHead.png" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <!-- <h3 class="logo">Term<span class="text-[#009688]">Track</span></h3> -->
+     <img src="images/logo.png" class="w-[160px]" alt="">
+    <div class="nav-links flex items-center gap-2">
+      <select id="voiceSelect" class="mr-4 p-[5px] hover:bg-[#068275] transition-all voiceSelect w-[10vw] line-clamp-1 bg-[#009688] text-white rounded-[5px]">
+        <option value="">Select Voice</option>
+      </select>
+    </div>
+    <i class="ri-menu-4-fill hidden menuIcon p-[5px] bg-[#009688] flex items-center justify-center rounded-[10px] w-[35px] h-[35px] text-[18px] cursor-pointer"></i>
+  </header>
+  <div class="searchBarCon">
+    <div class="searchBox rounded-lg flex items-center justify-between w-full bg-[#2E2E2E] text-white">
+      <input onchange="removeVali()" onfocus="focusInput()" onblur="blurInput()" type="text" placeholder="Search for a term" class="searchInput rounded-lg flex-1 p-[15px] border-[0px] outline-[0px]" id="term" />
+      <i class="ri-search-line searchBtn hover:bg-[#068275] transition-all mr-4 p-[5px] bg-[#009688] flex items-center justify-center rounded-[50%] w-[35px] h-[35px] text-[18px] cursor-pointer"></i>
+    </div>
+  </div>
+  <div class="resutScreen overflow-y-auto">
+    <div class="welcomeScreen p-[20px]">
+      <h2 class="text-3xl my-3">Welcome To <span>Term<span class="text-[#009688]">Track</span></span></h2>
+      <p>Created By <a href="https://www.youtube.com/channel/UCY2ZhM00ed3bW-nTJcyMYBg" target="_blank">CodeWithMahdi</a> Youtube Channel</p>
+      <p class="text-[gray] my-1">Try searching for a word.</p>
+    </div>
+    <div class="screenResult p-[20px]">
+      <!-- Results will be displayed here -->
+    </div>
+    <div class="screenLoading text-3xl hidden flex flex-col items-center justify-center h-full w-full p-[20px] ">
+     Loading...
+    </div>
+    <div class="screenNotFound hidden p-[20px] flex flex-col items-center justify-center h-full">
+      <img src="images/oops.png" class="w-[200px]" alt="">
+      <h3 class="text-xl my-3 font-[600]">No Definitions Found</h3>
+      <p class="text-[gray]">Sorry pal, we couldn't find definitions for the word you were looking for.</p>
+      <p class="text-[gray]">You can try the search again at later time or head to the web instead.</p>
+    </div>
+  </div>
+
+
+  <!-- models -->
+   <div class="aboutModelCon">
+     <div class="aboutModel">
+      <div class="flex items-center justify-between border-b-[1px] border-b-[#444444] pb-3">
+        <h2 class="text-3xl">About US</h2>
+        <i onclick="removeClass('.aboutModelCon')" class="ri-close-fill w-[30px] h-[30px] rounded-[50%] bg-[#009688] flex items-center justify-center text-[20px] cursor-pointer"></i>
+      </div>
+
+      <div>
+        <p style="margin-top: 10px; margin-bottom: 5px;">About This App</p>
+        <p class="text-[gray] text-[14px]">This app is developed using HTML CSS and JavaScript. <br> By the <span class="text-[#009688]">Mo. Mahdi Farooqui</span></p>
+            
+        <p style="margin-top: 10px; margin-bottom: 5px;">Features of <span class="text-[#009688]">TermTrack</span>.</p>
+
+        <ul>
+          <li class="text-[gray] text-[14px]">Search Meanings, Definitions, Synonyms, Antonyms, Examples and much more.</li>
+        </ul>
+      </div>
+
+      <p style="margin-top: 10px; margin-bottom: 5px;">Explore The YouTube Channel. <span class="text-[#009688]">CodeWithMahdi</span></p>
+      <button onclick="goOnYoutube()" class="bg-[#009688] p-[10px] min-w-[150px] rounded-0 border-0 outline-0 cursor-pointer mt-2">Go On YouTube</button>
+      
+     </div>
+   </div>
+  <script src="script.js"></script>
+</body>
+</html>

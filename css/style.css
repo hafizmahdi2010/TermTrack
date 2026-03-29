@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: hidden !important;
+  background-color: var(--background);
+  color: var(--primary-text);
+  padding: 0px 100px;
+}
+
+html {
+  overflow: hidden !important;
+}
+
+:root {
+  --background: #1E1E1E;
+  --primary-text: #EAEAEA;
+  --secondary-text: #B0B0B0;
+  --accent-color: #009688;
+  --accent-hover: #068275;
+  --button-background: #333333;
+  --button-text: #EAEAEA;
+  --border-color: #444444;
+  --input-background: #2E2E2E;
+  --error-color: #F44336;
+}
+
+.hide{
+  display: none;
+}
+
+.menuIcon{
+  position: relative;
+  z-index: 333;
+  display: none;
+}
+
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: var(--input-background);
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+
+.required{
+  outline: 1px solid var(--error-color);
+}
+
+button {
+  background-color: var(--button-background);
+  color: var(--button-text);
+  display: inline-block;
+  background-color: var(--accent-color);
+  color: var(--primary-text);
+  padding: 0.5rem 1rem;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+button:hover,i:hover {
+  background-color: var(--accent-hover);
+}
+
+input,
+textarea {
+  background-color: var(--input-background);
+  color: var(--primary-text);
+  border: 1px solid var(--border-color);
+}
+
+a{
+  transition: .3s;
+}
+
+a:hover{
+  color: var(--accent-color);
+}
+
+.error-message {
+  color: var(--error-color);
+}
+
+/* Header styles  */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  height: 80px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+header .logo {
+  font-size: 24px;
+}
+
+.resutScreen{
+  width: 100%;
+  height: 75vh;
+  margin-top: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+}
+.searchBox.active{
+  outline: 1px solid var(--accent-color);
+}
+
+.aboutModelCon{
+  position: fixed;
+  height: 100vh;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(0, 0, 0,.4);
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.aboutModel{
+  width: 40vw;
+  border-radius: 10px;
+  min-height: 60vh;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+  background-color: var(--background);
+  padding: 20px;
+}
+.aboutModelCon.active{
+  display: flex;
+}
